@@ -30,6 +30,6 @@ public class ChatMessage {
 
     @Override
     public String toString() {
-        return "ChatMessage{from='" + from + "', text='" + text + "'}";
-    }
+    return "ChatMessage{from='" + from + "', text='" + text + "'}";
+}
 }

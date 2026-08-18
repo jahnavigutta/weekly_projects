@@ -14,7 +14,9 @@ public class KafkaMessageService {
     }
 
     public void sendMessage(String topic, ChatMessage message) {
-    kafkaTemplate.send(topic, message);
+    if (topic != null && message != null) {
+        kafkaTemplate.send(topic, message);
+    }
 }
 }
 

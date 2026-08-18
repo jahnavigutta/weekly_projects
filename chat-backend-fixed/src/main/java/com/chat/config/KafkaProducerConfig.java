@@ -27,7 +27,8 @@ public class KafkaProducerConfig {
     }
 
     @Bean
-    public KafkaTemplate<String, ChatMessage> kafkaTemplate() {
-        return new KafkaTemplate<>(producerFactory());
-    }
+    public KafkaTemplate<String, ChatMessage> kafkaTemplate(
+        ProducerFactory<String, ChatMessage> producerFactory) {
+    return new KafkaTemplate<>(producerFactory);
+}
 }
