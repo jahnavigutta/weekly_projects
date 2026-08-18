@@ -28,8 +28,9 @@ public class ChatMessage {
         this.text = text;
     }
 
+    // Returns a readable representation of the chat message
     @Override
     public String toString() {
-    return "ChatMessage{from='" + from + "', text='" + text + "'}";
-}
+        return "ChatMessage{from='" + from + "', text='" + text + "'}";
+    }
 }
